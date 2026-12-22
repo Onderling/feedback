@@ -9,3 +9,6 @@ package-lock.json
 # secrets — never commit
 .env
 .env.*
+
+# packed platform packages, made by scripts/install-from-packs.mjs
+.packs/
