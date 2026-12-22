@@ -56,7 +56,8 @@ Evidence, model comparisons, and adversarial stress-tests: [`docs/FINDINGS.md`](
 ## Bring it up
 
 ```bash
-npm install
+# until the platform packages are published (after the alpha), install from a canopy-mono checkout:
+npm run install-from-packs -- --from /path/to/canopy-mono   # packs its packages/*, installs, restores package.json
 npm test                    # node:test — the full suite, no LLM required
 
 # with a local model (Ollama):

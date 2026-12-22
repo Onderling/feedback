@@ -10,6 +10,7 @@
   },
   "scripts": {
     "test": "node --test",
+    "install-from-packs": "node scripts/install-from-packs.mjs",
     "mockup-smoke": "node scripts/mockup-project-smoke.js",
     "clean-smoke": "node scripts/clean-smoke.js",
     "pipeline-smoke": "node scripts/pipeline-smoke.js",
